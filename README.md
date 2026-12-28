@@ -1,41 +1,73 @@
-Bugün Motive misin?
+# Bugün Motive misin? (Are You Motivated Today?)
 
-İş yerinde her gün herkesin psikolojisi farklı. Ama bunu anlamak zor — özellikle "nasılsın?" diye sorduğunda herkes "iyiyim" diyor.
-Bu uygulama o sorunu çözmek için yapıldı.
-Her sabah çalışanlar kısa bir check-in yapıyor. Sorular doğrudan "nasılsın?" değil — davranışsal psikoloji tekniklerine dayalı, projeksiyon ve fizyolojik göstergeler kullanıyor. Kişi farkında olmadan gerçek durumunu yansıtıyor. Yönetici ise gün içinde kimin desteğe ihtiyacı olduğunu tek bakışta görüyor.
-Düşük puan "kötü" demek değil. "Bugün bu kişiye biraz dikkat et" demek.
-Çalışan tarafında:
+[English](#english) · [Deutsch](#deutsch) · [Español](#español) · [Türkçe](#türkçe)
 
-Her gün 5 kısa soru (havuzdan farklı kombinasyon)
-Haftalık / aylık / yıllık kendi grafiklerin
-Puan ve seri sistemi, 9 farklı rozet
-Duruma göre kişisel öneriler
+**https://anilkus.github.io/bugun-motive-misin/**
 
-Yönetici tarafında:
+## English
 
-Günlük durum özeti (yeşil / sarı / kırmızı)
-7 günlük geçmiş ızgarası
-Çalışan ekleme / yönetim
+Ask "How are you?" at work and everyone says "fine". This prototype tries a short daily check-in with indirect questions inspired by behavioural psychology, so that someone who needs support is easier to notice.
 
-----------
+**Features**
 
-Is Today a Good Day?
+- Employees: 5 short questions a day, weekly, monthly and yearly charts, streaks, 9 badges and tips
+- Managers: a green, yellow and red daily overview, a 7-day history and team management
+- A low score means "check in on this person", not "something is wrong"
 
-Every morning feels different — but in most workplaces, when you ask "how are you?", everyone just says "fine."
-This app was built to see past that.
-Employees do a short daily check-in. The questions aren't direct — they're based on behavioral psychology: projection, physiological cues, time perception. People reveal how they actually feel without realizing it. Managers see at a glance who might need a little extra support today.
-A low score doesn't mean something is wrong. It means "check in on this person."
-For employees:
+**Good to know**
 
-5 short questions daily (different combinations each day)
-Weekly / monthly / yearly mood history chart
-Points, streaks, and 9 unlockable badges
-Personalized tips based on daily score
+- **This is a demo.** Log in with the sample accounts on the start page. Data stays in your browser.
+- It is not a medical or diagnostic tool. In a real workplace, employees should know what is measured and who sees it.
+- Single HTML file, in Turkish.
 
-For managers:
+## Deutsch
 
-Daily status overview (green / yellow / red)
-7-day history grid per employee
-Add and manage team members
+Auf „Wie geht's?“ antworten bei der Arbeit alle mit „gut“. Dieser Prototyp probiert einen kurzen täglichen Check-in mit indirekten, von der Verhaltenspsychologie inspirierten Fragen, damit leichter auffällt, wer Unterstützung braucht.
 
+**Funktionen**
 
+- Beschäftigte: 5 kurze Fragen am Tag, Wochen-, Monats- und Jahresverlauf, Serien, 9 Abzeichen und Tipps
+- Führungskräfte: Tagesübersicht in Grün, Gelb und Rot, 7-Tage-Verlauf und Teamverwaltung
+- Ein niedriger Wert heißt „frag mal nach“, nicht „etwas stimmt nicht“
+
+**Gut zu wissen**
+
+- **Dies ist eine Demo.** Anmeldung mit den Beispielkonten auf der Startseite. Die Daten bleiben im Browser.
+- Kein medizinisches oder diagnostisches Werkzeug. Im echten Betrieb sollten alle wissen, was gemessen wird und wer es sieht.
+- Eine einzige HTML-Datei, auf Türkisch.
+
+## Español
+
+Si preguntas «¿Qué tal?» en el trabajo, todos dicen «bien». Este prototipo prueba un breve registro diario con preguntas indirectas inspiradas en la psicología conductual, para notar mejor quién necesita apoyo.
+
+**Funciones**
+
+- Empleados: 5 preguntas cortas al día, gráficos semanales, mensuales y anuales, rachas, 9 insignias y consejos
+- Responsables: resumen diario en verde, amarillo y rojo, historial de 7 días y gestión del equipo
+- Una puntuación baja significa «acércate a esta persona», no «algo va mal»
+
+**Conviene saber**
+
+- **Es una demo.** Entra con las cuentas de ejemplo de la página de inicio. Los datos se quedan en tu navegador.
+- No es una herramienta médica ni de diagnóstico. En un trabajo real, los empleados deben saber qué se mide y quién lo ve.
+- Un solo archivo HTML, en turco.
+
+## Türkçe
+
+İş yerinde "nasılsın?" diye sorunca herkes "iyiyim" diyor. Bu prototip, davranışsal psikolojiden esinlenen dolaylı sorularla kısa bir günlük yoklama deniyor ki desteğe ihtiyacı olan daha kolay fark edilsin.
+
+**Özellikler**
+
+- Çalışan: günde 5 kısa soru, haftalık, aylık ve yıllık grafikler, seri, 9 rozet ve öneriler
+- Yönetici: yeşil, sarı, kırmızı günlük özet, 7 günlük geçmiş ve ekip yönetimi
+- Düşük puan "bir sorun var" değil, "bugün bu kişiyle ilgilen" demek
+
+**Bilmekte fayda var**
+
+- **Bu bir demodur.** Giriş sayfasındaki örnek hesaplarla girilir. Veriler tarayıcında kalır.
+- Tıbbi ya da tanı koyan bir araç değildir. Gerçek bir iş yerinde çalışanlar neyin ölçüldüğünü ve kimin gördüğünü bilmelidir.
+- Tek HTML dosyası.
+
+---
+
+[Anıl Kuş](https://anilkus.github.io/)
