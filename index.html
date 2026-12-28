@@ -2,6 +2,7 @@
 <html lang="tr">
 <head>
 <meta charset="UTF-8">
+<script src="dil.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Bugün Motive misin?</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -696,7 +697,7 @@ function handleAns(text,idx){
   if(idx>=0&&idx<q.weights.length){sc=q.weights[idx];}
   else{
     const l=text.toLowerCase();
-    sc=l.includes('harika')||l.includes('güzel')||l.includes('iyi')?.6:
+    sc=EN?(/\b(great|good|well|happy|fine|love)\b/.test(l)&&!/\b(not|no)\b/.test(l)?.6:/\b(hard|bad|tired|awful|sad|stress\w*|sleep|not|no)\b/.test(l)?-.6:0):l.includes('harika')||l.includes('güzel')||l.includes('iyi')?.6:
        l.includes('zor')||l.includes('kötü')||l.includes('uyumak')||l.includes('yorgun')?-.6:0;
   }
   scores.push(sc);step++;renderProg(step);
